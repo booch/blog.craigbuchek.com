@@ -1,0 +1,38 @@
+baseURL = 'https://blog.craigbuchek.com/'
+languageCode = 'en-us'
+title = "Craig Buchek's Blog"
+theme = 'PaperMod'
+paginate = 10
+
+[params]
+  defaultTheme = "light"
+  showReadingTime = true
+  showShareButtons = false
+  showPostNavLinks = true
+  showBreadCrumbs = true
+  showToc = false
+  hideSummary = false
+  showtitle = true
+
+  [params.homeInfoParams]
+    Title = "Craig Buchek's Blog"
+    Content = ""
+
+[menu]
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 10
+  [[menu.main]]
+    identifier = "archive"
+    name = "Archive"
+    url = "/archives/"
+    weight = 20
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
